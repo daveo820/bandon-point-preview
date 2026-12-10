@@ -1,0 +1,11 @@
+# Hashed images, video, and fonts are build output. Mark them generated
+# so GitHub's language bar reflects the HTML rather than the media.
+assets/** linguist-generated
+*.avif linguist-generated
+*.webp linguist-generated
+*.jpg linguist-generated
+*.jpeg linguist-generated
+*.png linguist-generated
+*.ico linguist-generated
+*.mp4 linguist-generated
+*.woff2 linguist-generated
